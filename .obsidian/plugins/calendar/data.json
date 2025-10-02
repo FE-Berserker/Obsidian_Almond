@@ -1,0 +1,10 @@
+{
+  "shouldConfirmBeforeCreate": true,
+  "weekStart": "locale",
+  "wordsPerDot": 250,
+  "showWeeklyNote": true,
+  "weeklyNoteFormat": "gggg年W周记录",
+  "weeklyNoteTemplate": "0- Obsidian/模板/每周周记模板.md",
+  "weeklyNoteFolder": "00 - 每日日记/WeeklyNote",
+  "localeOverride": "system-default"
+}

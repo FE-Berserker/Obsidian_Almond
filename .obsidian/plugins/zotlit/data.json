@@ -1,0 +1,27 @@
+{
+  "logLevel": "INFO",
+  "citationEditorSuggester": false,
+  "showCitekeyInSuggester": false,
+  "literatureNoteFolder": "005_文献",
+  "enableServer": false,
+  "serverPort": 9091,
+  "serverHostname": "127.0.0.1",
+  "template": {
+    "folder": "001_Obsidian/模板",
+    "templates": {
+      "filename": "<%= it.citekey ?? it.title ??  it.DOI ?? it.key %>.md"
+    }
+  },
+  "updateAnnotBlock": false,
+  "updateOverwrite": false,
+  "autoPairEta": false,
+  "autoTrim": [
+    false,
+    false
+  ],
+  "autoRefresh": true,
+  "zoteroDataDir": "I:\\Zotero",
+  "citationLibrary": 1,
+  "imgExcerptImport": false,
+  "imgExcerptPath": "ZtImgExcerpt"
+}

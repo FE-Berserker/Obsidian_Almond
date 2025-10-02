@@ -1,0 +1,12 @@
+filters:
+  and:
+    - file.inFolder("008_计算器")
+    - file.tags.contains("Calculator")
+views:
+  - type: cards
+    name: 概念墙
+    order:
+      - file.name
+      - file.ctime
+    cardSize: 270
+    imageAspectRatio: 1

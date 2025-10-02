@@ -1,0 +1,12 @@
+filters:
+  and:
+    - file.inFolder("004_Cards/Concepts")
+    - '!file.name.startsWith("00.")'
+views:
+  - type: cards
+    name: 概念墙
+    order:
+      - file.name
+      - file.ctime
+    cardSize: 270
+    imageAspectRatio: 1

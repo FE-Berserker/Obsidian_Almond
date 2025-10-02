@@ -1,0 +1,32 @@
+filters:
+  or:
+    - file.path.startsWith("005_文献")
+    - concepts.containsAny(this.title)
+    - concepts.containsAny(this.ch)
+properties:
+  note.title:
+    displayName: 论文题目
+  note.citekey:
+    displayName: CiteKey
+  file.links:
+    displayName: 内链
+  file.tags:
+    displayName: 标签
+views:
+  - type: table
+    name: 概念检索论文
+    order:
+      - title
+      - concepts
+    sort:
+      - property: file.embeds
+        direction: ASC
+      - property: title
+        direction: ASC
+      - property: file.links
+        direction: ASC
+    rowHeight: medium
+    columnSize:
+      note.title: 278
+      note.citekey: 94
+      file.links: 84
