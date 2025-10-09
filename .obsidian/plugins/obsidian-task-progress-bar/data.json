@@ -65,7 +65,7 @@
   "markParentInProgressWhenPartiallyComplete": false,
   "taskStatuses": {
     "completed": "x|X",
-    "inProgress": ">|/",
+    "inProgress": ">",
     "abandoned": "-",
     "planned": "?",
     "notStarted": " "
@@ -73,7 +73,7 @@
   "countOtherStatusesAs": "notStarted",
   "excludeTaskMarks": "",
   "useOnlyCountMarks": false,
-  "onlyCountTaskMarks": "x|X|>|/",
+  "onlyCountTaskMarks": "x|X|>",
   "enableTaskStatusSwitcher": false,
   "enableCustomTaskMarks": false,
   "enableTextMarkInSourceMode": false,
@@ -87,7 +87,7 @@
   ],
   "taskStatusMarks": {
     "Not Started": " ",
-    "In Progress": "/",
+    "In Progress": ">",
     "Completed": "x",
     "Abandoned": "-",
     "Planned": "?"
@@ -528,7 +528,7 @@
         "id": "reward-series-episode",
         "name": "观看一集喜欢的剧集",
         "occurrence": "普通",
-        "inventory": 10
+        "inventory": 7
       },
       {
         "id": "reward-champagne-project",
@@ -840,9 +840,9 @@
         "completed": "x",
         "done": "x",
         "finished": "x",
-        "in-progress": "/",
-        "in progress": "/",
-        "doing": "/",
+        "in-progress": ">",
+        "in progress": ">",
+        "doing": ">",
         "planned": "?",
         "todo": "?",
         "cancelled": "-",
@@ -852,7 +852,6 @@
       "symbolToMetadata": {
         "x": "completed",
         "X": "completed",
-        "/": "in-progress",
         ">": "in-progress",
         "?": "planned",
         "-": "cancelled",
